@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Sistem Informasi Manajemen - Nah Sign</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <section class="login-screen" id="login-screen" aria-labelledby="login-title">
+    <div class="login-card">
+      <a class="brand" href="../index.html"><span class="brand-mark">N</span><span>Nah Sign <small>OPERATIONS</small></span></a>
+      <p class="eyebrow">SISTEM INFORMASI MANAJEMEN</p>
+      <h1 id="login-title">Masuk ke ruang kerja</h1>
+      <p class="muted">Pilih akun demo untuk melihat tampilan berdasarkan hak akses.</p>
+      <form id="login-form">
+        <label for="login-user">Akun demo</label>
+        <select id="login-user" required></select>
+        <label for="login-code">Kode demo</label>
+        <input id="login-code" type="password" autocomplete="current-password" required>
+        <button class="button primary full" type="submit">Masuk</button>
+        <p class="form-error" id="login-error" role="alert"></p>
+      </form>
+      <div class="demo-hint"><strong>Prototype tugas:</strong> kode bersama untuk demo adalah <code>DEMO123</code>. Autentikasi ini hanya simulasi di browser, bukan perlindungan akun sungguhan.</div>
+      <a class="back-link" href="../index.html">← Kembali ke situs Nah Sign</a>
+    </div>
+  </section>
+
+  <div class="app-shell" id="app-shell" hidden>
+    <aside class="sidebar">
+      <a class="brand sidebar-brand" href="../index.html"><span class="brand-mark">N</span><span>Nah Sign <small>OPERATIONS</small></span></a>
+      <p class="nav-caption">RUANG KERJA</p>
+      <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+        <button data-view="dashboard"><span>◫</span> Ringkasan</button>
+        <button data-view="orders"><span>▤</span> Pesanan</button>
+        <button data-view="production"><span>◷</span> Produksi</button>
+        <button data-view="customers"><span>♙</span> Pelanggan</button>
+        <button data-view="finance"><span>＄</span> Keuangan</button>
+        <button data-view="master"><span>⚙</span> Master data</button>
+        <button data-view="reports"><span>▥</span> Laporan</button>
+        <button data-view="users"><span>♧</span> Pengguna &amp; akses</button>
+        <button data-view="controls"><span>✓</span> Kontrol &amp; etika</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="local-note"><span class="status-dot"></span><span><strong>Mode demo lokal</strong><small>Data tersimpan di browser ini</small></span></div>
+        <button class="nav-button" id="logout-button"><span>↪</span> Keluar</button>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <div><p class="eyebrow">NAH SIGN / OPERATIONS</p><h1 id="page-title">Ringkasan</h1></div>
+        <div class="profile"><div class="avatar" id="user-avatar">A</div><div><strong id="user-name"></strong><small id="user-role"></small></div></div>
+      </header>
+      <div class="demo-banner"><strong>Prototype akademik:</strong> autentikasi, akses, dan penyimpanan hanya simulasi client-side. Jangan masukkan data pribadi atau transaksi nyata.</div>
+      <div id="view-root" class="view-root"></div>
+      <footer class="app-footer">Nah Sign MIS · Data contoh sintetis · Perubahan hanya tersimpan di browser ini</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
