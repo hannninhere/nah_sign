@@ -1,0 +1,83 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: site
+    label: Konten situs
+    files:
+      - name: site_data
+        label: Data situs
+        file: data.json
+        fields:
+          - label: Jenis desain
+            name: categories
+            widget: list
+            fields:
+              - label: Kode
+                name: value
+                widget: string
+                hint: Gunakan kode unik, misalnya logo. Kode ini dipakai di kategori portofolio.
+              - label: Nama
+                name: label
+                widget: string
+          - label: Portofolio
+            name: portfolio
+            widget: list
+            fields:
+              - label: ID
+                name: id
+                widget: number
+              - label: Judul
+                name: title
+                widget: string
+              - label: Kode jenis desain
+                name: cat
+                widget: string
+                hint: Harus sama dengan kode pada daftar Jenis desain.
+              - label: Keterangan
+                name: desc
+                widget: string
+              - label: Gambar
+                name: img
+                widget: image
+                required: false
+          - label: Daftar jasa
+            name: services
+            widget: list
+            fields:
+              - label: ID
+                name: id
+                widget: number
+              - label: Nama jasa
+                name: name
+                widget: string
+              - label: Deskripsi
+                name: desc
+                widget: text
+              - label: Harga
+                name: price
+                widget: string
+              - label: Satuan
+                name: unit
+                widget: string
+          - label: Jadwal
+            name: schedule
+            widget: list
+            fields:
+              - label: Tanggal
+                name: date
+                widget: string
+                hint: Format YYYY-MM-DD.
+              - label: Status
+                name: status
+                widget: select
+                options:
+                  - available
+                  - busy
+              - label: Catatan
+                name: note
+                widget: string
