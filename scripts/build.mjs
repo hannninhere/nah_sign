@@ -9,6 +9,7 @@ const data = JSON.parse(await readFile(resolve(root, "data.json"), "utf8"));
 await mkdir(dist, { recursive: true });
 await cp(resolve(root, "index.html"), resolve(dist, "index.html"));
 await cp(resolve(root, "admin"), resolve(dist, "admin"), { recursive: true });
+await cp(resolve(root, "management"), resolve(dist, "management"), { recursive: true });
 await cp(resolve(root, "images"), resolve(dist, "images"), { recursive: true });
 await writeFile(
   resolve(dist, "data.js"),
